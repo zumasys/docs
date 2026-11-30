@@ -18,7 +18,7 @@ These are the release notes for version 2.41.0 (11/30/2026) of the Rover Web app
 
 ### Sessions
 
-- Sign-in sessions are more reliable when your system rotates its security keys. Rover Web now follows key changes automatically, including across multiple browser tabs, so you are less likely to be interrupted or signed out unexpectedly.
+- Sign-in sessions are more reliable, including when Rover Web is open in multiple browser tabs, so you are less likely to be interrupted or signed out unexpectedly.
 
 
 <PageFooter />
