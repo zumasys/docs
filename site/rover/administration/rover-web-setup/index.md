@@ -17,6 +17,8 @@ Using the Rover ERP Web Client requires properly setup `SECURITY` records via `S
 | SO.E2       | Accounting Credit Hold Release Access  |
 | CASH.E      | POS Receipt History and POF tabs       |
 | CUST.Q      | Customer Module                        |
+| DATAEXPORT  | Import & Export Module (Export tab)    |
+| DATAIMPORT  | Import & Export Module (Import tab)    |
 | FSO.E       | Field Services Module                  |
 | INVENTORY   | Inventory Module Menu Item             |
 | INV.Q       | Inventory Module                       |
@@ -40,19 +42,15 @@ Using the Rover ERP Web Client requires properly setup `SECURITY` records via `S
 | ST.BE       | Rover Scan Shop Transaction            |
 | ST.E3       | Rover Scan Wo Completion               |
 | TICKET.E    | Ticketing Module                       |
-| DATAIMPORT  | Import & Export Module (Import tab)    |
-| DATAEXPORT  | Import & Export Module (Export tab)    |
 
 ## Data Import and Export
 
 The **Import & Export** module is controlled by the `DATAIMPORT` and `DATAEXPORT` commands on the **Access Rights** tab of `SECURITY.E`. Neither command has a desktop counterpart, so add them as new entries to the security profile.
 
-| Command         | Purpose                                                                     |
-| --------------- | --------------------------------------------------------------------------- |
-| DATAIMPORT      | Shows the **Import** tab. Check **View** to display the tab.                |
-| DATAEXPORT      | Shows the **Export** tab. Check **View** to display the tab.                |
-| DATAIMPORTADMIN | Reserved for future admin import features. Not currently enforced.          |
-| DATAEXPORTADMIN | Reserved for future admin export features. Not currently enforced.          |
+| Command    | Purpose                                                      |
+| ---------- | ------------------------------------------------------------ |
+| DATAEXPORT | Shows the **Export** tab. Check **View** to display the tab. |
+| DATAIMPORT | Shows the **Import** tab. Check **View** to display the tab. |
 
 A user with either `DATAIMPORT` or `DATAEXPORT` sees **Import & Export** in the menu. The module opens on the **Import** tab when the user has `DATAIMPORT`, otherwise on the **Export** tab.
 
