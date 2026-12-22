@@ -40,6 +40,36 @@ Using the Rover ERP Web Client requires properly setup `SECURITY` records via `S
 | ST.BE       | Rover Scan Shop Transaction            |
 | ST.E3       | Rover Scan Wo Completion               |
 | TICKET.E    | Ticketing Module                       |
+| DATAIMPORT  | Import & Export Module (Import tab)    |
+| DATAEXPORT  | Import & Export Module (Export tab)    |
 
+## Data Import and Export
+
+The **Import & Export** module is controlled by the `DATAIMPORT` and `DATAEXPORT` commands on the **Access Rights** tab of `SECURITY.E`. Neither command has a desktop counterpart, so add them as new entries to the security profile.
+
+| Command         | Purpose                                                                     |
+| --------------- | --------------------------------------------------------------------------- |
+| DATAIMPORT      | Shows the **Import** tab. Check **View** to display the tab.                |
+| DATAEXPORT      | Shows the **Export** tab. Check **View** to display the tab.                |
+| DATAIMPORTADMIN | Reserved for future admin import features. Not currently enforced.          |
+| DATAEXPORTADMIN | Reserved for future admin export features. Not currently enforced.          |
+
+A user with either `DATAIMPORT` or `DATAEXPORT` sees **Import & Export** in the menu. The module opens on the **Import** tab when the user has `DATAIMPORT`, otherwise on the **Export** tab.
+
+### File-Level Access
+
+`DATAIMPORT` and `DATAEXPORT` grant access to the module only. The files a user can work with are controlled by the entry command for each file. For example, `PARTS.E` controls the `PARTS` file.
+
+| File    | Entry Command | Import | Export |
+| ------- | ------------- | ------ | ------ |
+| COST    | COST.E        | Yes    | Yes    |
+| CUST    | CUST.E        | Yes    | No     |
+| PARTS   | PARTS.E       | Yes    | Yes    |
+| ROUTING | ROUTING.E     | Yes    | Yes    |
+
+- **Import**: The file appears in the list when the user has its entry command. Uploading and processing records requires both **Add** and **Chg** rights on that command.
+- **Export**: The file appears in the list when the user has **View** rights on its entry command.
+
+If a user has no eligible files, the tab displays a permissions error.
 
 <PageFooter />
